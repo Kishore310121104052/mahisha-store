@@ -1,23 +1,17 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import TopMenuBar from "./components/TopMenuBar";
+import BottomMenuBar from "./components/BottomMenuBar";
+import "./App.css";
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <TopMenuBar />
+      <BottomMenuBar />
+      <div className="content">
+        <h1>Welcome to Mahisha Store</h1>
+        <p>Your friendly neighborhood grocery store online!</p>
+      </div>
     </div>
   );
 }
