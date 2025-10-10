@@ -79,7 +79,7 @@ const TopMenuBar = ({ onDeliveryClick }) => {
       </div>
 
       <div className="top-right">
-        <span className="contact-number">+91 96007 19401 / 93604 77075</span>
+        <span className="contact-number">📞 +91 96007 19401 / 93604 77075</span>
         <button className="login-btn">Login</button>
       </div>
     </div>

@@ -43,12 +43,31 @@
   flex-wrap: wrap;
 }
 
+/* ✅ Updated search container for icon inside */
+.search-container {
+  position: relative;
+  display: inline-block;
+  flex: 1;
+  min-width: 240px;
+}
+
 .search-bar {
-  padding: 6px 12px;
+  padding: 7px 1px;
+  padding-right: 0px; /* space for icon */
   border-radius: 6px;
   border: 1px solid #ccc;
-  flex: 1;
-  min-width: 150px;
+  width: 95%;
+  font-size: 14px;
+}
+
+.search-icon {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #555;
+  font-size: 16px;
 }
 
 .cart-btn {
@@ -84,6 +103,10 @@
   .cart-btn {
     font-size: 14px;
     padding: 6px 10px;
+  }
+
+  .search-container {
+    width: 100%;
   }
 
   .search-bar {

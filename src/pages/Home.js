@@ -4,7 +4,7 @@ import "./Home.css";
 
 function Home() {
   return (
-    <div className="home-container">
+    <div className="home-page">
       <h1>Welcome to Mahisha Store 🛒</h1>
       <p>Your trusted online grocery and household essentials store.</p>
 
