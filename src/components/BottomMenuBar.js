@@ -35,3 +35,4 @@ function BottomMenuBar() {
 }
 
 export default BottomMenuBar;
+ 

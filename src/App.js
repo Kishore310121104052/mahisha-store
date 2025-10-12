@@ -4,6 +4,7 @@ import TopMenuBar from "./components/TopMenuBar";
 import BottomMenuBar from "./components/BottomMenuBar";
 import LocationPopup from "./components/LocationPopup";
 import Home from "./pages/Home";
+import Footer from "./components/Footer";
 import NewArrival from "./pages/NewArrival";
 import Cart from "./pages/Cart"; // ✅ Added Cart page import
 import "./App.css";
@@ -34,6 +35,7 @@ function App() {
           show={showLocationPopup}
           onClose={() => setShowLocationPopup(false)}
         />
+        <Footer />
       </div>
     </Router>
   );

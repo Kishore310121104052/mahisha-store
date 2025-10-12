@@ -1,54 +1,26 @@
-/* src/pages/Home.css */
-.home-page {
-  text-align: center;
-  padding: 40px;
-  background-color: #f8f9fa;
+/* ✅ Offer banner styling - full width edge-to-edge */
+.offer-banner-wrapper {
+  width: 100vw; /* full viewport width */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw; /* remove page padding */
+  margin-right: -50vw;
+  overflow: hidden;
+  margin-bottom: 50px;
 }
 
-.home-page h1 {
-  color: #333;
-  font-size: 2rem;
-}
-
-.home-page p {
-  color: #555;
-  font-size: 1.1rem;
-}
-
-/* Optional: add styling for product grid */
-.product-grid {
-  display: flex;
-  justify-content: center;
-  gap: 30px;
-  margin-top: 40px;
-  flex-wrap: wrap;
-}
-
-.product-card {
-  background: white;
-  border-radius: 10px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-  padding: 20px;
-  width: 220px;
-  transition: transform 0.2s;
-}
-
-.product-card:hover {
-  transform: translateY(-5px);
-}
-
-.product-card img {
+.offer-banner-img {
   width: 100%;
-  border-radius: 8px;
-  margin-bottom: 15px;
+  height: auto;
+  max-height: 550px; /* optional - adjust as needed */
+  object-fit: cover; /* makes it cover nicely */
+  border-radius: 0; /* removes curve for full width */
+  transition: transform 0.5s ease, box-shadow 0.4s ease;
 }
 
-.product-card h3 {
-  color: #333;
-  margin-bottom: 8px;
-}
-
-.product-card p {
-  color: #666;
-  font-size: 0.9rem;
+/* ✨ Hover effect */
+.offer-banner-img:hover {
+  transform: scale(1.00);
+  box-shadow: 0 8px 28px rgba(255, 111, 97, 0.5);
 }

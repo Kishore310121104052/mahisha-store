@@ -1,0 +1,191 @@
+/* ✅ Wrapper for the entire section */
+.home-banner-wrapper {
+  width: 100%;
+  margin-left: -200px;
+  padding: 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ✅ Animated & centered title */
+.shop-by-category-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #ff6f61;
+  margin-right: -400px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  text-align: center;
+  position: relative;
+  display: inline-block;
+  animation: fadeUp 1.2s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+
+/* ✨ Hover glow effect on title */
+.shop-by-category-title:hover {
+  text-shadow: 0 0 15px rgba(255, 111, 97, 0.8), 0 0 30px rgba(255, 111, 97, 0.5);
+  transform: scale(1.05);
+}
+
+.shop-by-category-title::after {
+  content: "";
+  display: block;
+  height: 4px;
+  width: 70%;
+  background-color: #ff6f61;
+  margin: 10px auto 0;
+  border-radius: 3px;
+  animation: underlineGlow 2s infinite alternate ease-in-out;
+}
+
+/* ✨ Glowing underline animation */
+@keyframes underlineGlow {
+  0% {
+    box-shadow: 0 0 5px #ff6f61;
+  }
+  100% {
+    box-shadow: 0 0 20px #ff6f61;
+  }
+}
+
+/* ✅ Fade-up animation */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ✅ Grid layout (5 per row) */
+.home-categories-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  justify-content: center;
+  justify-items: center;
+  align-items: center;
+  gap: 40px 40px;
+  width: fit-content;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* ✅ Each Category Box */
+.category-box {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  overflow: hidden;
+  width: 230px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* ✨ Hover animations and glow */
+.category-box:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(255, 111, 97, 0.6);
+}
+
+/* ✅ Smooth fade-in for all boxes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ✅ Image area */
+.category-img-wrapper {
+  background-color: #fff;
+  padding: 15px;
+  transition: all 0.4s ease-in-out;
+}
+
+/* ✨ Image floating hover animation */
+.category-box:hover .category-img-wrapper {
+  transform: translateY(-5px);
+}
+
+.category-img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.category-box:hover .category-img {
+  transform: scale(1.08) rotate(1deg);
+}
+
+/* ✅ Text */
+.category-name {
+  padding: 15px 10px 20px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #222;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* ✨ Text hover animation */
+.category-box:hover .category-name {
+  color: #ff6f61;
+  transform: scale(1.08);
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 1200px) {
+  .home-categories-container {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+  }
+
+  .shop-by-category-title {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .home-categories-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+
+  .shop-by-category-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-categories-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .shop-by-category-title {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-categories-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .shop-by-category-title {
+    font-size: 1.6rem;
+  }
+}
