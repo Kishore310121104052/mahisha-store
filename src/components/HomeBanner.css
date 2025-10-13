@@ -46,6 +46,7 @@
   0% {
     box-shadow: 0 0 5px #ff6f61;
   }
+
   100% {
     box-shadow: 0 0 20px #ff6f61;
   }
@@ -57,6 +58,7 @@
     opacity: 0;
     transform: translateY(25px);
   }
+
   100% {
     opacity: 1;
     transform: translateY(0);
@@ -101,6 +103,7 @@
     opacity: 0;
     transform: scale(0.95);
   }
+
   to {
     opacity: 1;
     transform: scale(1);
@@ -112,9 +115,11 @@
   background-color: #fff;
   padding: 15px;
   transition: all 0.4s ease-in-out;
+  display: flex; /* ✅ flex for vertical + horizontal centering */
+  justify-content: center;
+  align-items: center;
 }
 
-/* ✨ Image floating hover animation */
 .category-box:hover .category-img-wrapper {
   transform: translateY(-5px);
 }
@@ -139,7 +144,6 @@
   transition: color 0.3s ease, transform 0.3s ease;
 }
 
-/* ✨ Text hover animation */
 .category-box:hover .category-name {
   color: #ff6f61;
   transform: scale(1.08);
@@ -172,6 +176,7 @@
   .home-categories-container {
     grid-template-columns: repeat(2, 1fr);
     gap: 25px;
+    justify-items: center; /* ✅ Center images horizontally */
   }
 
   .shop-by-category-title {
@@ -183,9 +188,34 @@
   .home-categories-container {
     grid-template-columns: 1fr;
     gap: 20px;
+    justify-items: center; /* ✅ Center images horizontally */
   }
 
   .shop-by-category-title {
     font-size: 1.6rem;
+  }
+}
+
+/* ✅ Extra Mobile Responsiveness for very small devices */
+@media (max-width: 360px) {
+  .home-categories-container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    width: 95%;
+    margin: 0 auto;
+    justify-items: center; /* ✅ Center images horizontally */
+  }
+
+  .category-box {
+    width: 100%;
+  }
+
+  .category-img {
+    height: 150px;
+  }
+
+  .shop-by-category-title {
+    font-size: 1.4rem;
+    margin-right: 0;
   }
 }
